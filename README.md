@@ -17,9 +17,8 @@ npm run dev
 Backend runs at: http://localhost:5000
 API Docs: http://localhost:5000/api/docs
 
-**Admin Login:**
-- Email: admin@smartinverters.in
-- Password: Admin@123
+**Admin Login:** the seed script creates an admin account for local development
+(see `backend/prisma/seed.js`). Never use the seeded password in production.
 
 ### 2. Frontend Setup
 
